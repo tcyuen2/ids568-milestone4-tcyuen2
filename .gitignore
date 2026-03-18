@@ -1,0 +1,25 @@
+﻿# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Data files (too large for git)
+data/
+output_local/
+output_dist/
+test_data/
+test_output/
+run1/
+run2/
+
+# Spark temp files
+spark-warehouse/
+derby.log
+metastore_db/
+
+
+# OS files
+.DS_Store

@@ -1,0 +1,10 @@
+{
+  "mode": "local",
+  "workers": 1,
+  "shuffle_partitions": 20,
+  "total_runtime_sec": 49.504,
+  "input_rows": 10000000,
+  "output_rows": 10000000,
+  "output_columns": 29,
+  "app_id": "local-1773808702371"
+}
